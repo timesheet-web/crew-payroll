@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Crew Payroll</title>
+  <meta name="theme-color" content="#2f628c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Payroll">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <button id="sheetBtn" class="sheet-btn" type="button"></button>
+    <div id="grand" class="grand"></div>
+  </header>
+  <main id="view"></main>
+  <button id="fab" class="fab" type="button">+ Add shift</button>
+  <nav>
+    <button type="button" data-tab="shifts">Shifts</button>
+    <button type="button" data-tab="summary">Summary</button>
+    <button type="button" data-tab="rates">Rates</button>
+    <button type="button" data-tab="files">Timesheets</button>
+  </nav>
+  <dialog id="editor"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="calc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
